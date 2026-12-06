@@ -20,7 +20,7 @@
 
 ## Screenrecord
 
-https://github.com/user-attachments/assets/4827e9cb-7e6d-4bf6-a757-e25108f2cbb4
+https://github.com/user-attachments/assets/f9f2caac-61bc-4d10-8b6a-b940ff122f94
 
 ## Features
 
